@@ -32,4 +32,3 @@
 ## 📫 Connect with Me
 
 - LinkedIn: https://www.linkedin.com/in/lina-riche-profile13/
-
